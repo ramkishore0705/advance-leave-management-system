@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leave Management</title>
+
+  
+  <link rel="stylesheet" href="../css/style.css">
+
+  
+  <link rel="stylesheet" href="../css/leave.css">
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="logo">ALMS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="attendance.html">Attendance</a></li>
+      <li><a href="leave.html" class="active">Leave</a></li>
+      <li><a href="data.html">Data</a></li>
+      <li><a href="sign-in.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <h2 class="page-title">Apply for Leave</h2>
+
+
+  <div class="leave-container">
+    <form class="leave-form">
+      
+      <label>Employee / Student Name</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Leave Type</label>
+      <select required>
+        <option value="">-- Select Leave Type --</option>
+        <option>Casual Leave</option>
+        <option>Medical Leave</option>
+        <option>Emergency Leave</option>
+      </select>
+
+      <label>From Date</label>
+      <input type="date" required>
+
+      <label>To Date</label>
+      <input type="date" required>
+
+      <label>Reason</label>
+      <textarea rows="4" placeholder="Enter leave reason" required></textarea>
+
+      <button type="submit">Submit Leave</button>
+
+    </form>
+  </div>
+
+</body>
+</html>

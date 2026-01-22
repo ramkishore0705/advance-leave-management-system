@@ -1,0 +1,62 @@
+
+
+.data-container {
+  width: 90%;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+
+.data-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.data-card:hover {
+  transform: translateY(-5px);
+}
+
+.data-card h3 {
+  font-size: 22px;
+  color: #1e90ff;
+}
+
+.data-card p {
+  font-size: 18px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+.total {
+  color: #333;
+}
+
+.present-count {
+  color: #28a745;
+}
+
+.absent-count {
+  color: #dc3545;
+}
+
+.leave-count {
+  color: #ff9800;
+}
+
+
+@media (max-width: 768px) {
+  .data-card {
+    padding: 18px;
+  }
+
+  .data-card h3 {
+    font-size: 20px;
+  }
+}
